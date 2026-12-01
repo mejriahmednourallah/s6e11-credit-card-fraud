@@ -1,0 +1,13 @@
+data/
+cache/
+*.csv
+!docs/*.csv
+submission*.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+catboost_info/
+*.npy
+*.npz
